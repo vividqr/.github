@@ -19,12 +19,14 @@ brew install vividqr/tap/qrcheck
 qrcheck flyer.png --report review.html
 ```
 
+Prefer [npm](https://www.npmjs.com/package/qrcheck) or [Cargo](https://crates.io/crates/qrcheck)? Run `npx qrcheck flyer.png` or install with `cargo install qrcheck --locked`.
+
 Images work out of the box. Add Poppler for PDFs or FFmpeg for videos. Video scans sample frames, so short appearances can be missed.
 
 | Project | What you can do |
 | --- | --- |
 | [qrcheck](https://github.com/vividqr/qrcheck) | Scan a file or folder and export HTML or JSON. |
-| [QR Preflight](https://github.com/vividqr/qrcheck-action) | Check artwork in a GitHub Actions workflow. |
+| [QR Preflight](https://github.com/marketplace/actions/qr-preflight-by-vividqr) | Check artwork in a GitHub Actions workflow. |
 | [Homebrew tap](https://github.com/vividqr/homebrew-tap) | Install the CLI on macOS and Linux. |
 
 ### Found a code we missed?
