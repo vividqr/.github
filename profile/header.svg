@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="218" viewBox="0 0 1120 218" role="img" aria-labelledby="title">
+  <title id="title">VividQR · Open source</title>
+  <rect width="1120" height="218" rx="26" fill="#fff7f1"/>
+  <g transform="translate(46 45) scale(3.2)">
+    <path d="M12 19 5 12 12 5 19 12 16 15 M28 19 35 12 28 5 21 12 24 15 M13 25 20 18 27 25" fill="none" stroke="#11162a" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M20 27 24 31 20 35 16 31Z" fill="#ff7a6b" stroke="#ff7a6b" stroke-linejoin="round"/>
+  </g>
+  <g font-family="Helvetica,Arial,sans-serif" fill="#11162a">
+    <text x="202" y="115" font-weight="700" font-size="76" letter-spacing="-4">VividQR</text>
+    <text x="207" y="157" font-size="18" font-weight="700" letter-spacing="5">OPEN SOURCE</text>
+  </g>
+  <g transform="translate(905 109) rotate(45)" fill="#11162a">
+    <rect x="-68" y="-68" width="136" height="136" rx="27" fill="none" stroke="#11162a" stroke-width="19"/>
+    <rect x="-30" y="-30" width="60" height="60" rx="10" fill="#ff7a6b"/>
+    <path d="M-131 -32h26v26h-26zM-131 6h26v26h-26zM-131 44h26v26h-26zM-169 6h26v26h-26zM-169 82h26v26h-26zM-93 82h26v26h-26zM105 -32h26v26h-26zM105 6h26v26h-26zM143 -70h26v26h-26zM105 -108h26v26h-26zM67 -108h26v26h-26z"/>
+  </g>
+</svg>
